@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 175" width="440" height="175" role="img" aria-label="Most Used Languages for @oscarmmi">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="24" y="48" width="392" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .title { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #58a6ff; }
+    .lbl   { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .val   { font: 700 12px 'Cascadia Code', Consolas, monospace; fill: #8b949e; }
+  ]]></style>
+  <rect x="0.75" y="0.75" width="438.5" height="173.5" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Most Used Languages</text>
+  <g clip-path="url(#bar-clip)">
+    <rect x="24.00" y="48" width="186.84" height="10" fill="#4F5D95"/>
+    <rect x="210.84" y="48" width="80.60" height="10" fill="#663399"/>
+    <rect x="291.44" y="48" width="51.29" height="10" fill="#f1e05a"/>
+    <rect x="342.73" y="48" width="47.63" height="10" fill="#41b883"/>
+    <rect x="390.36" y="48" width="14.65" height="10" fill="#e34c26"/>
+    <rect x="405.01" y="48" width="10.99" height="10" fill="#3178c6"/>
+  </g>
+  <circle cx="29" cy="82" r="4.5" fill="#4F5D95"/>
+  <text x="40" y="86" class="lbl">PHP</text>
+  <text x="204" y="86" text-anchor="end" class="val">47.7%</text>
+  <circle cx="233" cy="82" r="4.5" fill="#663399"/>
+  <text x="244" y="86" class="lbl">CSS</text>
+  <text x="408" y="86" text-anchor="end" class="val">20.6%</text>
+  <circle cx="29" cy="110" r="4.5" fill="#f1e05a"/>
+  <text x="40" y="114" class="lbl">JavaScript</text>
+  <text x="204" y="114" text-anchor="end" class="val">13.1%</text>
+  <circle cx="233" cy="110" r="4.5" fill="#41b883"/>
+  <text x="244" y="114" class="lbl">Vue</text>
+  <text x="408" y="114" text-anchor="end" class="val">12.1%</text>
+  <circle cx="29" cy="138" r="4.5" fill="#e34c26"/>
+  <text x="40" y="142" class="lbl">HTML</text>
+  <text x="204" y="142" text-anchor="end" class="val">3.7%</text>
+  <circle cx="233" cy="138" r="4.5" fill="#3178c6"/>
+  <text x="244" y="142" class="lbl">TypeScript</text>
+  <text x="408" y="142" text-anchor="end" class="val">2.8%</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 175" width="440" height="175" role="img" aria-label="GitHub Stats for @oscarmmi">
+  <style><![CDATA[
+    .title { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+    .lbl   { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #24292f; }
+    .val   { font: 700 12.5px 'Cascadia Code', Consolas, monospace; fill: #1f2328; }
+    .rank  { font: 800 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .sub   { font: 600 9.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; letter-spacing: 0.8px; }
+  ]]></style>
+  <rect x="0.75" y="0.75" width="438.5" height="173.5" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Oscar Muñoz's GitHub Stats</text>
+  <text x="24" y="60" class="lbl">Contributions (Last Year)</text>
+  <text x="280" y="60" text-anchor="end" class="val">912</text>
+  <text x="24" y="83" class="lbl">Public Repositories</text>
+  <text x="280" y="83" text-anchor="end" class="val">179</text>
+  <text x="24" y="106" class="lbl">Active Coding Days</text>
+  <text x="280" y="106" text-anchor="end" class="val">102 days</text>
+  <text x="24" y="129" class="lbl">Longest Streak (12m)</text>
+  <text x="280" y="129" text-anchor="end" class="val">15 days</text>
+  <text x="24" y="152" class="lbl">GitHub Followers</text>
+  <text x="280" y="152" text-anchor="end" class="val">90</text>
+  <circle cx="362" cy="98" r="42" fill="none" stroke="#eaeef2" stroke-width="6"/>
+  <circle cx="362" cy="98" r="42" fill="none" stroke="#1a7f37" stroke-width="6"
+          stroke-dasharray="221.7 263.9" stroke-linecap="round"
+          transform="rotate(-90 362 98)"/>
+  <text x="362" y="103" text-anchor="middle" class="rank">9+y</text>
+  <text x="362" y="118" text-anchor="middle" class="sub">SENIOR</text>
+</svg>
