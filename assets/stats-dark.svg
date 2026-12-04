@@ -9,7 +9,7 @@
   <rect x="0.75" y="0.75" width="438.5" height="173.5" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <text x="24" y="32" class="title">Oscar Muñoz's GitHub Stats</text>
   <text x="24" y="60" class="lbl">Contributions (Last Year)</text>
-  <text x="280" y="60" text-anchor="end" class="val">912</text>
+  <text x="280" y="60" text-anchor="end" class="val">913</text>
   <text x="24" y="83" class="lbl">Public Repositories</text>
   <text x="280" y="83" text-anchor="end" class="val">179</text>
   <text x="24" y="106" class="lbl">Active Coding Days</text>

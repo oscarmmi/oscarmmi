@@ -17,7 +17,7 @@
     <rect x="291.44" y="48" width="51.29" height="10" fill="#f1e05a"/>
     <rect x="342.73" y="48" width="47.63" height="10" fill="#41b883"/>
     <rect x="390.36" y="48" width="14.65" height="10" fill="#e34c26"/>
-    <rect x="405.01" y="48" width="10.99" height="10" fill="#3178c6"/>
+    <rect x="405.01" y="48" width="10.99" height="10" fill="#3572A5"/>
   </g>
   <circle cx="29" cy="82" r="4.5" fill="#4F5D95"/>
   <text x="40" y="86" class="lbl">PHP</text>
@@ -34,7 +34,7 @@
   <circle cx="29" cy="138" r="4.5" fill="#e34c26"/>
   <text x="40" y="142" class="lbl">HTML</text>
   <text x="204" y="142" text-anchor="end" class="val">3.7%</text>
-  <circle cx="233" cy="138" r="4.5" fill="#3178c6"/>
-  <text x="244" y="142" class="lbl">TypeScript</text>
+  <circle cx="233" cy="138" r="4.5" fill="#3572A5"/>
+  <text x="244" y="142" class="lbl">Python</text>
   <text x="408" y="142" text-anchor="end" class="val">2.8%</text>
 </svg>
